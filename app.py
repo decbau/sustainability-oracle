@@ -20,8 +20,8 @@ if st.button("RUN LIVE AI AUDIT"):
     if not api_key or not uploaded_file or not company_name:
         st.error("Please provide an API Key, Company Name, and PDF file.")
     else:
-        genai.configure(api_key=api_key)
-        model = genai.GenerativeModel('gemini-1.5-flash-latest') # Using the latest stable model
+        genai.configure(api_key=api_key) 
+        model = genai.GenerativeModel('gemini-2.5-flash')# Using the latest stable model
 
         # 4. Extract Text
         with st.spinner("Reading PDF..."):
